@@ -1,17 +1,17 @@
-Employee Attrition Prediction Using Machine Learning
+** Employee Attrition Prediction Using Machine Learning **
 
-Overview
+** Overview **
 
 Employee Attrition Prediction Using Machine Learning is a project that predicts whether an employee is likely to leave an organization. The project analyzes employee data and identifies important factors that influence attrition. This helps HR teams make better decisions to improve employee retention and reduce employee turnover.
 
-Objectives
+** Objectives **
 
 - Predict employee attrition using machine learning.
 - Identify the key factors that influence employees to leave.
 - Compare different machine learning models.
 - Help HR teams make data-driven decisions.
 
-Features
+** Features **
 
 - Data preprocessing and cleaning
 - Exploratory Data Analysis (EDA)
@@ -21,7 +21,7 @@ Features
 - Feature importance analysis
 - Data visualization with charts
 
-Dataset
+** Dataset **
 
 The project uses the IBM HR Analytics Employee Attrition dataset, which contains employee information such as:
 
@@ -35,7 +35,7 @@ The project uses the IBM HR Analytics Employee Attrition dataset, which contains
 - Years at Company
 - Attrition (Target Variable)
 
-Technologies Used
+** Technologies Used **
 
 - Python
 - Pandas
@@ -45,13 +45,13 @@ Technologies Used
 - Scikit-learn
 - Jupyter Notebook
 
-Machine Learning Models
+** Machine Learning Models: **
 
 - Logistic Regression
 - Random Forest Classifier
 - Gradient Boosting Classifier
 
-Evaluation Metrics
+** Evaluation Metrics **
 
 The models were evaluated using:
 
@@ -61,7 +61,7 @@ The models were evaluated using:
 - ROC-AUC Score
 - Confusion Matrix
 
-Visualizations
+** Visualizations **
 
 The project includes:
 
@@ -90,7 +90,7 @@ EmployeeAttrition_[MaddipatlaHemaLatha]/
    └── chart5_roc_curves.png                       
 
 
-Installation
+## Installation
 
 1. Clone the repository:
 
@@ -120,5 +120,5 @@ Future Improvements
 - Add an interactive dashboard for HR managers.
 
 Author
-Hema Latha Maddipatla
+Maddipatla Hema Latha
 B.Tech – Artificial Intelligence and Machine Learning
